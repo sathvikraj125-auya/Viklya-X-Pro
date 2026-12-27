@@ -26,7 +26,9 @@ input.num{width:80px}textarea{width:100%;min-height:80px}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
 nav button{border:0;padding:10px 2px}
 #toast{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:12px;border-radius:12px;text-align:center}
-</style></head><body><main>
+</style>
+<link rel="manifest" href="manifest.json">
+</head><body><main>
 <div class="row between"><b>Attendance register</b><select id="sem" aria-label="Semester"></select></div>
 <div id="view"></div></main><nav id="nav"></nav><div id="toast" role="status" hidden></div>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -177,4 +179,10 @@ else if(id=='rule')S.rule=v;else if(id=='lunch')S.lunch=Math.max(0,+v||0);
 else return;
 save();render()});
 render();
-</script></body></html>
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+</body></html>
