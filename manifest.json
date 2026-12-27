@@ -1,0 +1,17 @@
+{
+  "name": "Viklya-X Pro",
+  "short_name": "Viklya-X",
+  "start_url": "/Viklya-X-Pro/",
+  "scope": "/Viklya-X-Pro/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2693/2693507.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
